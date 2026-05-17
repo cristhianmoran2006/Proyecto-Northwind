@@ -1,0 +1,44 @@
+CRITICAL - 2026-05-16 22:13:42 --> Undefined array key "CustomerID"
+in APPPATH\Views\orders\lista.php on line 40.
+ 1 APPPATH\Views\orders\lista.php(40): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "CustomerID"', 'APPPATH\\Views\\orders\\lista.php', 40)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\orders\\lista.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1134): CodeIgniter\View\View->render('orders/lista', [], true)
+ 5 APPPATH\Controllers\Orders.php(29): view('orders/lista', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Orders->index()
+ 7 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Orders))
+ 8 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-05-16 22:14:56 --> Undefined array key "CustomerID"
+in APPPATH\Views\orders\lista.php on line 40.
+ 1 APPPATH\Views\orders\lista.php(40): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "CustomerID"', 'APPPATH\\Views\\orders\\lista.php', 40)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\orders\\lista.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1134): CodeIgniter\View\View->render('orders/lista', [], true)
+ 5 APPPATH\Controllers\Orders.php(29): view('orders/lista', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Orders->index()
+ 7 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Orders))
+ 8 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-05-16 22:14:59 --> Undefined array key "CustomerID"
+in APPPATH\Views\orders\lista.php on line 40.
+ 1 APPPATH\Views\orders\lista.php(40): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "CustomerID"', 'APPPATH\\Views\\orders\\lista.php', 40)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\orders\\lista.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1134): CodeIgniter\View\View->render('orders/lista', [], true)
+ 5 APPPATH\Controllers\Orders.php(29): view('orders/lista', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Orders->index()
+ 7 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Orders))
+ 8 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
+CRITICAL - 2026-05-16 22:29:36 --> Trying to access array offset on value of type float
+in APPPATH\Views\reports\admin_log.php on line 23.
+ 1 APPPATH\Views\reports\admin_log.php(23): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type float', 'APPPATH\\Views\\reports\\admin_log.php', 23)
+ 2 SYSTEMPATH\View\View.php(213): include('APPPATH\\Views\\reports\\admin_log.php')
+ 3 SYSTEMPATH\View\View.php(216): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1134): CodeIgniter\View\View->render('reports/admin_log', [], true)
+ 5 APPPATH\Controllers\Reports.php(115): view('reports/admin_log', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(927): App\Controllers\Reports->adminLog()
+ 7 SYSTEMPATH\CodeIgniter.php(482): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Reports))
+ 8 SYSTEMPATH\CodeIgniter.php(351): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 FCPATH\index.php(67): CodeIgniter\CodeIgniter->run()
